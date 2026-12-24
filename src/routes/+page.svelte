@@ -1,8 +1,8 @@
 <script lang="ts">
-    import {characters, spells} from "$lib/stores/stores";
-    import {createCharacter} from "$lib/utils/createCharacter";
-    import CharacterCard from "$lib/components/CharacterCard.svelte";
-    import Section from "$lib/components/Section.svelte";
+    import {characters, spells} from "#lib/stores/stores.ts";
+    import {createCharacter} from "#lib/utils/createCharacter.ts";
+    import CharacterCard from "#lib/components/CharacterCard.svelte";
+    import Section from "#lib/components/Section.svelte";
 
     function createNewCharacter() {
         const character = createCharacter();

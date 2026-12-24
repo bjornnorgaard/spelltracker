@@ -1,6 +1,6 @@
 <script lang="ts">
-    import Section from "$lib/components/Section.svelte";
-    import {characters} from "$lib/stores/stores";
+    import Section from "#lib/components/Section.svelte";
+    import {characters} from "#lib/stores/stores.ts";
 
     const {data} = $props();
 

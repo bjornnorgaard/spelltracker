@@ -1,5 +1,5 @@
-import type {ChangelogEntry} from "$lib/utils/changelog";
-import type {ChangelogAckState} from "$lib/utils/changelog-ack";
+import type {ChangelogEntry} from "#lib/utils/changelog.ts";
+import type {ChangelogAckState} from "#lib/utils/changelog-ack.ts";
 
 export type FirstVisitState = {
     /** ISO timestamp when the app was first visited in this browser. */

@@ -1,11 +1,11 @@
-import type { Character } from "$lib/types/character";
+import type { Character } from "#lib/types/character.ts";
 import {
     DEFAULT_SPELLCASTING_ABILITY,
     DEFAULT_SPELLCASTING_ABILITY_SCORE,
     DND_CLASSES,
     SPELL_LEVELS
-} from "$lib/utils/constants";
-import { applyClassResourcePresets } from "$lib/utils/custom-resource-presets";
+} from "#lib/utils/constants.ts";
+import { applyClassResourcePresets } from "#lib/utils/custom-resource-presets.ts";
 
 export function createCharacter(): Character {
     const newCharacter: Character = {

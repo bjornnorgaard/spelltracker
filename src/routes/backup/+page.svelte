@@ -1,6 +1,6 @@
 <script lang="ts">
     import { onMount } from "svelte";
-    import { characters, spells } from "$lib/stores/stores";
+    import { characters, spells } from "#lib/stores/stores.ts";
 
     const SPELLS_STORAGE_KEY = "spelltracker:spells";
     const CHARACTERS_STORAGE_KEY = "spelltracker:characters";

@@ -1,6 +1,6 @@
 import { describe, expect, it } from "vitest";
 
-import { getSavingThrowAbility, spellRequiresSavingThrow } from "$lib/utils/spell-save-parser";
+import { getSavingThrowAbility, spellRequiresSavingThrow } from "#lib/utils/spell-save-parser.ts";
 
 describe("spellRequiresSavingThrow", () => {
     it("returns true when spell text references a saving throw", () => {

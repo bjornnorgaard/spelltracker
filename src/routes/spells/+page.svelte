@@ -1,11 +1,11 @@
 <script lang="ts">
-    import PageHeader from "$lib/components/PageHeader.svelte";
-    import SectionHeader from "$lib/components/SectionHeader.svelte";
-    import { spells } from "$lib/stores/stores";
-    import type { Spell } from "$lib/types/spell";
-    import { DND_CLASSES, SPELL_LEVELS, SPELL_SCHOOLS } from "$lib/utils/constants";
-    import { formatSpellLevelLong } from "$lib/utils/spell-formatter";
-    import { makeSpellId, spellsSuggestSubclassReimport } from "$lib/utils/spell-import";
+    import PageHeader from "#lib/components/PageHeader.svelte";
+    import SectionHeader from "#lib/components/SectionHeader.svelte";
+    import { spells } from "#lib/stores/stores.ts";
+    import type { Spell } from "#lib/types/spell.ts";
+    import { DND_CLASSES, SPELL_LEVELS, SPELL_SCHOOLS } from "#lib/utils/constants.ts";
+    import { formatSpellLevelLong } from "#lib/utils/spell-formatter.ts";
+    import { makeSpellId, spellsSuggestSubclassReimport } from "#lib/utils/spell-import.ts";
 
     let search = $state("");
     let selectedLevel = $state<string>("all");

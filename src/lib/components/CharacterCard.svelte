@@ -1,5 +1,5 @@
 <script lang="ts">
-    import { formatSpellLevel } from "$lib/utils/spell-formatter";
+    import { formatSpellLevel } from "#lib/utils/spell-formatter.ts";
 
     let { character, index = 0, showLink = false } = $props();
 </script>

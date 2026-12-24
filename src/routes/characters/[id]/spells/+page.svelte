@@ -1,18 +1,18 @@
 <script lang="ts">
-    import {characters, spells} from "$lib/stores/stores";
-    import {formatSpellLevel, formatSpellLevelLong} from "$lib/utils/spell-formatter";
+    import {characters, spells} from "#lib/stores/stores.ts";
+    import {formatSpellLevel, formatSpellLevelLong} from "#lib/utils/spell-formatter.ts";
     import {Circle, CircleCheckBig, CircleMinus, CirclePlus, Star} from "@lucide/svelte";
     import {Accordion} from "@skeletonlabs/skeleton-svelte";
     import {slide} from "svelte/transition";
-    import type {Character} from "$lib/types/character";
-    import type {FreeCastSpell} from "$lib/types/freeCastSpell";
-    import type {SpellNote} from "$lib/types/spellNote";
-    import type {Spell} from "$lib/types/spell";
-    import Section from "$lib/components/Section.svelte";
-    import {DEFAULT_SPELLCASTING_ABILITY_SCORE, DND_CLASSES} from "$lib/utils/constants";
-    import {spellMatchesSubclassFilters, spellsSuggestSubclassReimport, splitSpellSubclassLabels, subclassLabelClassPrefix, subclassLabelStripClassPrefix,} from "$lib/utils/spell-import";
-    import {calculateSpellSaveDc, getAbilityModifier, getProficiencyBonusForLevel} from "$lib/utils/spell-save-dc";
-    import {getSavingThrowAbility, spellRequiresSavingThrow} from "$lib/utils/spell-save-parser";
+    import type {Character} from "#lib/types/character.ts";
+    import type {FreeCastSpell} from "#lib/types/freeCastSpell.ts";
+    import type {SpellNote} from "#lib/types/spellNote.ts";
+    import type {Spell} from "#lib/types/spell.ts";
+    import Section from "#lib/components/Section.svelte";
+    import {DEFAULT_SPELLCASTING_ABILITY_SCORE, DND_CLASSES} from "#lib/utils/constants.ts";
+    import {spellMatchesSubclassFilters, spellsSuggestSubclassReimport, splitSpellSubclassLabels, subclassLabelClassPrefix, subclassLabelStripClassPrefix,} from "#lib/utils/spell-import.ts";
+    import {calculateSpellSaveDc, getAbilityModifier, getProficiencyBonusForLevel} from "#lib/utils/spell-save-dc.ts";
+    import {getSavingThrowAbility, spellRequiresSavingThrow} from "#lib/utils/spell-save-parser.ts";
 
     const {data} = $props();
     let character: Character = $derived.by(() => characters.current.find((c: any) => c.id === data.characterId));

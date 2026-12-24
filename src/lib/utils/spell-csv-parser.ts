@@ -1,5 +1,5 @@
-import type { Spell } from '$lib/types/spell';
-import { normalizeSpellSchoolName, parseSpellRitual } from '$lib/utils/spell-import';
+import type { Spell } from '#lib/types/spell.ts';
+import { normalizeSpellSchoolName, parseSpellRitual } from '#lib/utils/spell-import.ts';
 
 /**
  * Parse CSV spell data into Spell objects

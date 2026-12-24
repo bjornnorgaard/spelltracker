@@ -1,4 +1,4 @@
-import type { Spell } from "$lib/types/spell";
+import type { Spell } from "#lib/types/spell.ts";
 
 export const SAVE_ABILITIES = [
     "Strength",

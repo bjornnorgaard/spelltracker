@@ -1,7 +1,7 @@
 <script lang="ts">
     import {Dialog, Portal} from "@skeletonlabs/skeleton-svelte";
     import {CircleAlert,} from "@lucide/svelte";
-    import type {Spell} from "$lib/types/spell";
+    import type {Spell} from "#lib/types/spell.ts";
 
     interface Props {
         open: boolean;

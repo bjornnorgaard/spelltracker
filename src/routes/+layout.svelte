@@ -1,11 +1,11 @@
 <script lang="ts">
     import "./layout.css";
-    import ChangelogNotice from "$lib/components/ChangelogNotice.svelte";
-    import {characters, spells} from "$lib/stores/stores";
+    import ChangelogNotice from "#lib/components/ChangelogNotice.svelte";
+    import {characters, spells} from "#lib/stores/stores.ts";
     import {onMount} from "svelte";
-    import {DEFAULT_SPELLCASTING_ABILITY, DEFAULT_SPELLCASTING_ABILITY_SCORE, DND_CLASSES, SPELLCASTING_ABILITIES, type SpellcastingAbility} from "$lib/utils/constants";
-    import type {Character} from "$lib/types/character";
-    import {applyClassResourcePresets} from "$lib/utils/custom-resource-presets";
+    import {DEFAULT_SPELLCASTING_ABILITY, DEFAULT_SPELLCASTING_ABILITY_SCORE, DND_CLASSES, SPELLCASTING_ABILITIES, type SpellcastingAbility} from "#lib/utils/constants.ts";
+    import type {Character} from "#lib/types/character.ts";
+    import {applyClassResourcePresets} from "#lib/utils/custom-resource-presets.ts";
 
     let {children} = $props();
 

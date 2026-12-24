@@ -1,11 +1,11 @@
 import { describe, expect, it } from "vitest";
 
-import { createCharacter } from "$lib/utils/createCharacter";
+import { createCharacter } from "#lib/utils/createCharacter.ts";
 import {
     DEFAULT_SPELLCASTING_ABILITY,
     DEFAULT_SPELLCASTING_ABILITY_SCORE,
     SPELLCASTING_ABILITIES
-} from "$lib/utils/constants";
+} from "#lib/utils/constants.ts";
 
 describe("createCharacter", () => {
     it("defaults spellcasting ability to Intelligence", () => {

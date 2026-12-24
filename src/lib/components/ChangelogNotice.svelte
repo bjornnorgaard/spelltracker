@@ -1,10 +1,10 @@
 <script lang="ts">
     import {resolve} from "$app/paths";
     import {page} from "$app/state";
-    import {browser} from "$app/environment";
-    import {CHANGELOG_ENTRIES} from "$lib/data/changelog";
-    import {changelogAck, getChangelogAck} from "$lib/stores/stores";
-    import {getPendingChangelogEntries, getShippedEntryIds,} from "$lib/utils/changelog";
+    import {browser} from "$app/env";
+    import {CHANGELOG_ENTRIES} from "#lib/data/changelog.ts";
+    import {changelogAck, getChangelogAck} from "#lib/stores/stores.ts";
+    import {getPendingChangelogEntries, getShippedEntryIds,} from "#lib/utils/changelog.ts";
     import {Megaphone} from "@lucide/svelte";
 
     const pending = $derived.by(() => {

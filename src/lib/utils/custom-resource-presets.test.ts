@@ -1,8 +1,8 @@
 import { describe, expect, it } from "vitest";
 
-import type { Character } from "$lib/types/character";
-import { applyClassResourcePresets } from "$lib/utils/custom-resource-presets";
-import { DEFAULT_SPELLCASTING_ABILITY, DEFAULT_SPELLCASTING_ABILITY_SCORE } from "$lib/utils/constants";
+import type { Character } from "#lib/types/character.ts";
+import { applyClassResourcePresets } from "#lib/utils/custom-resource-presets.ts";
+import { DEFAULT_SPELLCASTING_ABILITY, DEFAULT_SPELLCASTING_ABILITY_SCORE } from "#lib/utils/constants.ts";
 
 function makeCharacter(overrides: Partial<Character> = {}): Character {
     return {

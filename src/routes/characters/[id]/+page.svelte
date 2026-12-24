@@ -1,19 +1,19 @@
 <script lang="ts">
-    import {characters, spells} from "$lib/stores/stores";
+    import {characters, spells} from "#lib/stores/stores.ts";
     import {Accordion} from "@skeletonlabs/skeleton-svelte";
-    import {formatSpellLevel, formatSpellLevelLong} from "$lib/utils/spell-formatter";
+    import {formatSpellLevel, formatSpellLevelLong} from "#lib/utils/spell-formatter.ts";
     import {slide} from "svelte/transition";
-    import {DEFAULT_SPELLCASTING_ABILITY_SCORE} from "$lib/utils/constants";
-    import {calculateSpellSaveDc, getAbilityModifier, getProficiencyBonusForLevel} from "$lib/utils/spell-save-dc";
-    import {getSavingThrowAbility, spellRequiresSavingThrow} from "$lib/utils/spell-save-parser";
-    import type {Spell} from "$lib/types/spell";
-    import type {SpellSlot} from "$lib/types/spellSlot";
-    import type {FreeCastSpell} from "$lib/types/freeCastSpell";
-    import ConcentrationWarningDialog from "$lib/components/ConcentrationWarningDialog.svelte";
-    import ConcentrationFloatingAlert from "$lib/components/ConcentrationFloatingAlert.svelte";
+    import {DEFAULT_SPELLCASTING_ABILITY_SCORE} from "#lib/utils/constants.ts";
+    import {calculateSpellSaveDc, getAbilityModifier, getProficiencyBonusForLevel} from "#lib/utils/spell-save-dc.ts";
+    import {getSavingThrowAbility, spellRequiresSavingThrow} from "#lib/utils/spell-save-parser.ts";
+    import type {Spell} from "#lib/types/spell.ts";
+    import type {SpellSlot} from "#lib/types/spellSlot.ts";
+    import type {FreeCastSpell} from "#lib/types/freeCastSpell.ts";
+    import ConcentrationWarningDialog from "#lib/components/ConcentrationWarningDialog.svelte";
+    import ConcentrationFloatingAlert from "#lib/components/ConcentrationFloatingAlert.svelte";
     import {BookOpenText, Brain, HeartPlus, ListTodo, RotateCcw, Sun, UserRoundPen, X, Zap} from "@lucide/svelte";
-    import type {Character} from "$lib/types/character";
-    import Section from "$lib/components/Section.svelte";
+    import type {Character} from "#lib/types/character.ts";
+    import Section from "#lib/components/Section.svelte";
 
     const {data} = $props();
     let character: Character = $derived.by(() => characters.current.find((c: any) => c.id === data.characterId));

@@ -1,10 +1,10 @@
 <script lang="ts">
     import {resolve} from "$app/paths";
     import {Accordion} from "@skeletonlabs/skeleton-svelte";
-    import PageHeader from "$lib/components/PageHeader.svelte";
-    import {CHANGELOG_ENTRIES} from "$lib/data/changelog";
-    import {changelogAck, getChangelogAck} from "$lib/stores/stores";
-    import {getChangelogEntriesNewestFirst, getShippedEntryIds, isChangelogEntryUnread, withEntryMarkedRead, withEntryMarkedUnread,} from "$lib/utils/changelog";
+    import PageHeader from "#lib/components/PageHeader.svelte";
+    import {CHANGELOG_ENTRIES} from "#lib/data/changelog.ts";
+    import {changelogAck, getChangelogAck} from "#lib/stores/stores.ts";
+    import {getChangelogEntriesNewestFirst, getShippedEntryIds, isChangelogEntryUnread, withEntryMarkedRead, withEntryMarkedUnread,} from "#lib/utils/changelog.ts";
     import {Megaphone} from "@lucide/svelte";
     import {slide} from "svelte/transition";
     import {untrack} from "svelte";

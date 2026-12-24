@@ -1,5 +1,5 @@
 <script lang="ts">
-    import SectionHeader from "$lib/components/SectionHeader.svelte";
+    import SectionHeader from "#lib/components/SectionHeader.svelte";
 
     const {title, subtitle, children} = $props();
 </script>

@@ -1,7 +1,7 @@
 <script lang="ts">
     import {Brain, X} from "@lucide/svelte";
     import {fly} from "svelte/transition";
-    import type {Spell} from "$lib/types/spell";
+    import type {Spell} from "#lib/types/spell.ts";
 
     interface Props {
         spell?: Spell;

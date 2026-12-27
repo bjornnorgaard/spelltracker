@@ -1,6 +1,6 @@
 import { describe, expect, it } from "vitest";
-import { convertSpellCsvRows } from "$lib/types/spell";
-import { buildSpellFromCsvRow, upsertSpellsByNameSource } from "$lib/utils/spell-import";
+import { convertSpellCsvRows } from "#lib/types/spell.ts";
+import { buildSpellFromCsvRow, upsertSpellsByNameSource } from "#lib/utils/spell-import.ts";
 
 describe("import merge integration", () => {
     it("converts json payload rows and merges updates by name+source", () => {

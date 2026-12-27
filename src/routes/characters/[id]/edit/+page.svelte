@@ -1,11 +1,11 @@
 <script lang="ts">
-    import {DEFAULT_SPELLCASTING_ABILITY, DEFAULT_SPELLCASTING_ABILITY_SCORE, DND_CLASSES, SPELLCASTING_ABILITIES} from "$lib/utils/constants";
-    import {characters, spells} from "$lib/stores/stores";
-    import {formatSpellLevel} from "$lib/utils/spell-formatter";
-    import {calculateSpellSaveDc, getAbilityModifier, getProficiencyBonusForLevel} from "$lib/utils/spell-save-dc";
-    import {applyClassResourcePresets} from "$lib/utils/custom-resource-presets";
-    import type {Character} from "$lib/types/character";
-    import Section from "$lib/components/Section.svelte";
+    import {DEFAULT_SPELLCASTING_ABILITY, DEFAULT_SPELLCASTING_ABILITY_SCORE, DND_CLASSES, SPELLCASTING_ABILITIES} from "#lib/utils/constants.ts";
+    import {characters, spells} from "#lib/stores/stores.ts";
+    import {formatSpellLevel} from "#lib/utils/spell-formatter.ts";
+    import {calculateSpellSaveDc, getAbilityModifier, getProficiencyBonusForLevel} from "#lib/utils/spell-save-dc.ts";
+    import {applyClassResourcePresets} from "#lib/utils/custom-resource-presets.ts";
+    import type {Character} from "#lib/types/character.ts";
+    import Section from "#lib/components/Section.svelte";
     import {ArrowDown, ArrowUp, Trash2} from "@lucide/svelte";
     import {onMount} from "svelte";
 

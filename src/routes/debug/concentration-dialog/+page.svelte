@@ -1,6 +1,6 @@
 <script lang="ts">
-    import ConcentrationWarningDialog from "$lib/components/ConcentrationWarningDialog.svelte";
-    import type { Spell } from "$lib/types/spell";
+    import ConcentrationWarningDialog from "#lib/components/ConcentrationWarningDialog.svelte";
+    import type { Spell } from "#lib/types/spell.ts";
 
     // Mock spell data for testing
     const currentSpell: Spell = {

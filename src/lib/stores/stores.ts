@@ -1,9 +1,9 @@
-import {LocalStorage} from "$lib/utils/storage.svelte";
-import {CHANGELOG_ENTRIES} from "$lib/data/changelog";
-import {normalizeChangelogAckState, type ChangelogAckState} from "$lib/utils/changelog-ack";
-import {seedFirstVisitAndChangelogAck} from "$lib/utils/first-visit";
-import type {Spell} from "$lib/types/spell";
-import type {Character} from "$lib/types/character";
+import {LocalStorage} from "#lib/utils/storage.svelte.ts";
+import {CHANGELOG_ENTRIES} from "#lib/data/changelog.ts";
+import {normalizeChangelogAckState, type ChangelogAckState} from "#lib/utils/changelog-ack.ts";
+import {seedFirstVisitAndChangelogAck} from "#lib/utils/first-visit.ts";
+import type {Spell} from "#lib/types/spell.ts";
+import type {Character} from "#lib/types/character.ts";
 
 const prefix = "spelltracker";
 

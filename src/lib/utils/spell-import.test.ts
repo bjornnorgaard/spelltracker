@@ -21,9 +21,9 @@ import {
     spellsSuggestSubclassReimport,
     type SourceEntry,
     upsertSpellsByNameSource,
-} from "$lib/utils/spell-import";
-import type { Spell } from "$lib/types/spell";
-import { convertSpellCsvRows } from "$lib/types/spell";
+} from "#lib/utils/spell-import.ts";
+import type { Spell } from "#lib/types/spell.ts";
+import { convertSpellCsvRows } from "#lib/types/spell.ts";
 
 describe("sourceFileToUrl", () => {
     it("resolves source file paths relative to the index URL", () => {

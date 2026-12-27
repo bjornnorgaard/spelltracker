@@ -1,7 +1,7 @@
 <script lang="ts">
     import { goto } from "$app/navigation";
-    import { characters, spells } from "$lib/stores/stores";
-    import type { Character } from "$lib/types/character";
+    import { characters, spells } from "#lib/stores/stores.ts";
+    import type { Character } from "#lib/types/character.ts";
 
     let resetStatus = $state("");
     let characterEdits = $state<Record<string, string>>({});
@@ -115,7 +115,7 @@
                                 <p class="preset-typo-caption text-surface-600-300">ID: {character.id}</p>
                             </div>
                         </div>
-                        <textarea class="code w-full" rows="10" bind:value={characterEdits[character.id]}></textarea>
+                        <textarea class="textarea w-full font-mono text-sm" rows="10" bind:value={characterEdits[character.id]}></textarea>
                         <div class="flex flex-col sm:flex-row gap-3 sm:items-center">
                             <button class="btn preset-filled-primary-500" onclick={() => saveCharacter(character.id)}> Save JSON </button>
                             <button class="btn preset-filled-surface-500" onclick={() => resetCharacter(character.id)}> Reset JSON </button>

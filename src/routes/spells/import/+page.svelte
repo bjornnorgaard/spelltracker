@@ -1,11 +1,11 @@
 <script lang="ts">
     import {untrack} from "svelte";
     import {resolve} from "$app/paths";
-    import {getSpellImportRepositoryUrl, spells, spellImportSettings} from "$lib/stores/stores";
-    import type {Spell} from "$lib/types/spell";
-    import {convertSpellCsvRows} from "$lib/types/spell";
-    import {buildSpellFromCsvRow, createSourceEntries, enrichSpellsWithLookupClasses, getSpellIndexUrlFromRepositoryUrl, getSpellSourceLookupUrl, selectAllSources, selectRecommendedSources, type SourceEntry, type SpellSourceLookup, upsertSpellsByNameSource,} from "$lib/utils/spell-import";
-    import Section from "$lib/components/Section.svelte";
+    import {getSpellImportRepositoryUrl, spells, spellImportSettings} from "#lib/stores/stores.ts";
+    import type {Spell} from "#lib/types/spell.ts";
+    import {convertSpellCsvRows} from "#lib/types/spell.ts";
+    import {buildSpellFromCsvRow, createSourceEntries, enrichSpellsWithLookupClasses, getSpellIndexUrlFromRepositoryUrl, getSpellSourceLookupUrl, selectAllSources, selectRecommendedSources, type SourceEntry, type SpellSourceLookup, upsertSpellsByNameSource,} from "#lib/utils/spell-import.ts";
+    import Section from "#lib/components/Section.svelte";
 
     let repositoryUrl = $state<string>(getSpellImportRepositoryUrl());
     let indexUrl = $state<string>("");

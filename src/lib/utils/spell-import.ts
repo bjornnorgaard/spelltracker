@@ -1,5 +1,5 @@
-import type { Spell, SpellCsvRow } from "$lib/types/spell";
-import { parseSpellLevel } from "$lib/utils/spell-formatter";
+import type { Spell, SpellCsvRow } from "#lib/types/spell.ts";
+import { parseSpellLevel } from "#lib/utils/spell-formatter.ts";
 
 export type SourceEntry = {
     source: string;

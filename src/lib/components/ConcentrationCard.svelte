@@ -1,6 +1,6 @@
 <script lang="ts">
     import {Brain, X} from "@lucide/svelte";
-    import type {Spell} from "$lib/types/spell";
+    import type {Spell} from "#lib/types/spell.ts";
     import {slide} from "svelte/transition";
 
     interface Props {

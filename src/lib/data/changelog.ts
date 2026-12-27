@@ -1,4 +1,4 @@
-import type {ChangelogEntry} from "$lib/utils/changelog";
+import type {ChangelogEntry} from "#lib/utils/changelog.ts";
 
 /**
  * In-app release notes. Keep entries sorted by `id` ascending (ISO date `YYYY-MM-DD`,

@@ -1,4 +1,4 @@
-import type {ChangelogEntry} from "$lib/utils/changelog";
+import type {ChangelogEntry} from "#lib/utils/changelog.ts";
 
 export type ChangelogAckState = {
     /** Entry ids the user has marked as read (only ids still present in the shipped changelog are kept). */

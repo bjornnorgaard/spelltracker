@@ -1,6 +1,6 @@
-import type { Character } from "$lib/types/character";
-import type { CustomResource } from "$lib/types/customResource";
-import { getAbilityModifier, getProficiencyBonusForLevel } from "$lib/utils/spell-save-dc";
+import type { Character } from "#lib/types/character.ts";
+import type { CustomResource } from "#lib/types/customResource.ts";
+import { getAbilityModifier, getProficiencyBonusForLevel } from "#lib/utils/spell-save-dc.ts";
 
 const SORCERY_POINTS_NAME = "Sorcery Points";
 const ARCANE_RECOVERY_NAME = "Arcane Recovery";

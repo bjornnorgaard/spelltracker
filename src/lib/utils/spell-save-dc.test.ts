@@ -4,7 +4,7 @@ import {
     calculateSpellSaveDc,
     getAbilityModifier,
     getProficiencyBonusForLevel,
-} from "$lib/utils/spell-save-dc";
+} from "#lib/utils/spell-save-dc.ts";
 
 describe("getProficiencyBonusForLevel", () => {
     it("returns expected D&D proficiency bonuses across tiers", () => {

@@ -26,7 +26,7 @@ After completing the code, ask the user if they want a playground link. Only cal
 
 These are repository-specific notes agents must follow when working on this project. Additions here are minimal and practical — do NOT change the project's style or conventions unless asked.
 
-- Frameworks & versions: this project uses Svelte 5 and SvelteKit (see `package.json` for exact versions). The app is configured with the Vercel adapter in `svelte.config.js`.
+- Frameworks & versions: this project uses Svelte 5 and SvelteKit (see `package.json` for exact versions). The app is configured with the Vercel adapter in `vite.config.ts`.
 
 - Local dev and build commands (use these exact npm scripts):
 
@@ -59,7 +59,7 @@ These are repository-specific notes agents must follow when working on this proj
 
 - Example file references (use these in task descriptions and PRs when relevant):
 
-  - `svelte.config.js` — shows adapter (Vercel)
+  - `vite.config.ts` — shows adapter (Vercel) and other SvelteKit options
   - `package.json` — shows dev scripts and core dependencies
   - `src/routes/` — top-level routing and pages
   - `src/lib/components/` — UI components (e.g. `CharacterCard.svelte`, `Section.svelte`)

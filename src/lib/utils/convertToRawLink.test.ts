@@ -1,6 +1,6 @@
 import { describe, expect, it } from "vitest";
 
-import { convertToRawLink } from "$lib/utils/convertToRawLink";
+import { convertToRawLink } from "#lib/utils/convertToRawLink.ts";
 
 describe("convertToRawLink", () => {
     it("converts a GitHub blob URL to the raw URL", () => {
